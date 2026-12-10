@@ -86,3 +86,25 @@ images.forEach((image) => {
     }, 0);
   });
 });
+
+// Session-aware navigation
+(function() {
+    var isLoggedIn = sessionStorage.getItem('isLoggedIn') === 'true';
+    var nav = document.querySelector('nav');
+    if (isLoggedIn) {
+        var loginLink = nav.querySelector('.login-nav-link');
+        if (loginLink) loginLink.remove();
+
+        var logoutLink = document.createElement('a');
+        logoutLink.href = '#';
+        logoutLink.className = 'logout-nav-link';
+        logoutLink.textContent = 'Logout';
+        logoutLink.addEventListener('click', function(e) {
+            e.preventDefault();
+            sessionStorage.removeItem('isLoggedIn');
+            localStorage.removeItem('rememberMe');
+            window.location.href = 'login.html';
+        });
+        nav.appendChild(logoutLink);
+    }
+})();

@@ -154,3 +154,132 @@ footer a {
 footer a:hover {
     text-decoration: underline;
 }
+
+/* ---- Login Page Styles ---- */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 250px);
+    padding: 20px;
+}
+
+.login-card {
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 40px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.login-card h2 {
+    text-align: center;
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 24px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #333;
+    font-size: 14px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="password"] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.form-group input:focus {
+    outline: 2px solid var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.error-message {
+    display: block;
+    color: #d32f2f;
+    font-size: 13px;
+    margin-top: 4px;
+    min-height: 18px;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.checkbox-group input[type="checkbox"] {
+    width: auto;
+}
+
+.checkbox-group label {
+    font-weight: normal;
+    margin-bottom: 0;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--primary-color);
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 6px;
+}
+
+.btn-login:hover {
+    background-color: #c62828;
+}
+
+.forgot-link {
+    text-align: center;
+    margin: 14px 0 8px;
+}
+
+.forgot-link a {
+    color: var(--primary-color);
+    font-size: 14px;
+    text-decoration: underline;
+}
+
+.status-message {
+    text-align: center;
+    margin-top: 12px;
+    font-size: 14px;
+    min-height: 20px;
+}
+
+.status-message.success {
+    color: #2e7d32;
+}
+
+.status-message.error {
+    color: #d32f2f;
+}
+
+.back-link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.back-link a {
+    color: var(--primary-color);
+    font-size: 14px;
+    text-decoration: underline;
+}

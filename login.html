@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Login - Keyboard Gallery</title>
+</head>
+<body id="top">
+    <header>
+        <div class="logo-container">
+            <img src="logo.png" alt="Logo">
+            <h1>fêe fím</h1>
+        </div>
+        <nav>
+            <a href="index.html#top">Home</a>
+            <a href="index.html#about">About</a>
+        </nav>
+    </header>
+
+    <div class="login-container">
+        <div class="login-card">
+            <h2>Login</h2>
+            <form id="loginForm" novalidate>
+                <div class="form-group">
+                    <label for="email">Email / Username</label>
+                    <input type="text" id="email" name="email" required
+                           aria-describedby="emailError" autocomplete="username">
+                    <span id="emailError" class="error-message" role="alert"
+                          aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required
+                           aria-describedby="passwordError" autocomplete="current-password">
+                    <span id="passwordError" class="error-message" role="alert"
+                          aria-live="polite"></span>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="rememberMe" name="rememberMe">
+                    <label for="rememberMe">Remember me</label>
+                </div>
+
+                <button type="submit" class="btn-login">Sign In</button>
+
+                <p class="forgot-link">
+                    <a href="#">Forgot password?</a>
+                </p>
+
+                <p id="formStatus" class="status-message" role="status"
+                   aria-live="polite"></p>
+            </form>
+            <p class="back-link"><a href="index.html">← Back to Home</a></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 Keyboard Gallery.</p>
+    </footer>
+
+    <script type="text/javascript" src="login.js"></script>
+</body>
+</html>
